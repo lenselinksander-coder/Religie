@@ -1,0 +1,6 @@
+{
+  "name": "Lera Wulan Tanah Ekan",
+  "description": "Een interactieve antropologische en filosofische visualisatie van het Lera Wulan Tanah Ekan-geloof van de Lamaholot-gemeenschap, inclusief een gedetailleerde historische tijdlijn en kosmische dualiteiten.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
